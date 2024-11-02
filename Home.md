@@ -1,3 +1,3 @@
-Welcome to the K_musinsa wiki!
+Welcome to the K_musinsa wiki!\n
 need to enter id and pw into encrypt function paramter
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/ae0184e0-01c8-4f3b-804e-3f450ba15032">
